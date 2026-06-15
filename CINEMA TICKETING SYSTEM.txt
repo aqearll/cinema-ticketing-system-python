@@ -1,0 +1,12 @@
+--------------------------
+      TICKET RECEIPT      
+--------------------------
+Booking ID: CT522
+Name: aqilah
+Date: 20-2-2025
+Movie: Perayaan Mati Rasa
+Hall: Hall A
+Seat Numbers: A01,A02
+Total: RM 36
+--------------------------
+
